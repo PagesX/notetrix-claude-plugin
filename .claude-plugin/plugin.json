@@ -1,0 +1,19 @@
+{
+  "name": "notetrix",
+  "displayName": "Notetrix",
+  "version": "1.0.0",
+  "description": "Save Claude conversations as notes in Notetrix, find and edit them later, assign tasks with due dates, share notes with your approval, and organize everything in folders.",
+  "author": {
+    "name": "PagesX",
+    "email": "team@pagesx.com",
+    "url": "https://notetrix.app/"
+  },
+  "homepage": "https://notetrix.app/",
+  "license": "MIT",
+  "keywords": ["notes", "note taking", "meeting notes", "checklists", "tasks", "markdown", "templates", "save chat results", "productivity"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://notetrix.app/docs/ai-apps",
+  "supportUrl": "https://notetrix.app/docs/ai-apps",
+  "privacyPolicyUrl": "https://notetrix.app/privacy",
+  "termsOfServiceUrl": "https://notetrix.app/terms"
+}

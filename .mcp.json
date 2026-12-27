@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notetrix": {
+      "type": "http",
+      "url": "https://notetrix.app/mcp"
+    }
+  }
+}
