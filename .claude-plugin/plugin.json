@@ -1,8 +1,8 @@
 {
   "name": "notetrix",
   "displayName": "Notetrix",
-  "version": "1.0.0",
-  "description": "Save Claude conversations as notes in Notetrix, find and edit them later, assign tasks with due dates, share notes with your approval, and organize everything in folders.",
+  "version": "1.0.1",
+  "description": "Collaborative notes for you, your team and Claude. Save conversations and meeting notes in Notetrix, find and edit them later, share notes with your approval, assign tasks with due dates, and organize everything in folders.",
   "author": {
     "name": "PagesX",
     "email": "team@pagesx.com",

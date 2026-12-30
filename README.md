@@ -11,6 +11,14 @@ Turn conversations into notes you can use again. Save a summary, meeting notes o
 - "Start this week's plan from a Notetrix template."
 - "Sort the notes in No folder into folders by topic."
 
+## 한국어 안내
+
+노트릭스(Notetrix)는 팀과 AI가 함께 쓰는 협업 노트입니다. Claude와 나눈 대화, 회의록, 체크리스트를 노트로 저장하고, 나중에 찾아 고치고, 동료에게 할 일을 맡기거나 노트를 공유할 수 있습니다. 노트 공유는 노트릭스에서 직접 승인해야 이루어집니다.
+
+- "이 대화를 노트릭스에 정리해 줘"
+- "이 노트를 하나에게 공유해 줘"
+- "이번 주 할 일 보여 줘"
+
 ## Skills
 
 | Skill | What it does |

@@ -1,6 +1,6 @@
 ---
 name: save-to-notetrix
-description: Save this conversation, a summary, meeting notes, a plan or a checklist as a note in Notetrix and return its link. Use when the user asks to write something down or keep it in Notetrix, for example "save this as a note in Notetrix" or "노트릭스에 정리해 줘".
+description: Save this conversation, a summary, meeting notes, a plan or a checklist as a note in Notetrix and return its link. Use when the user asks to write something down or keep it in Notetrix, for example "save this as a note in Notetrix", "노트릭스에 정리해 줘" or "노트릭스에 회의록 노트 작성해 줘".
 ---
 
 # Save to Notetrix
