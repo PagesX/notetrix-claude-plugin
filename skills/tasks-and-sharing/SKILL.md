@@ -1,6 +1,6 @@
 ---
 name: tasks-and-sharing
-description: List, add, assign, schedule and finish tasks in Notetrix, read or leave comments on them, and share a note or folder with someone. Use when the user asks what is due in Notetrix, gives a task to a person, checks one off, or wants to share a Notetrix note, for example "share this Notetrix note with Hana", "이번 주 할 일 보여 줘", "노트릭스 노트 공유해 줘" or "노트릭스에서 팀원과 협업 노트로 쓰게 해 줘".
+description: List, add, assign, schedule and finish tasks in Notetrix, read or leave comments on them, and share a note or folder with someone. Use when the user asks what is due in Notetrix, gives a task to a person, checks one off, or wants to share a Notetrix note, for example "share this Notetrix note with Hana", "ノートリックスで今週のタスクを見せて", "이번 주 할 일 보여 줘" or "노트릭스 협업 노트 공유해 줘".
 ---
 
 # Notetrix tasks and sharing

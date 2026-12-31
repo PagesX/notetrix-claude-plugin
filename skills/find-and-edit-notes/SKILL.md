@@ -1,6 +1,6 @@
 ---
 name: find-and-edit-notes
-description: Find a note in Notetrix, read or summarize it, add to it or rewrite a part. Use when the user mentions a note they already have in Notetrix or wants to use it in this conversation.
+description: Find a note in Notetrix, read or summarize it, add to it or rewrite a part. Use when the user mentions a note they already have in Notetrix or wants to use it in this conversation, for example "add this to my Launch plan note in Notetrix", "ノートリックスの議事録を探して" or "노트릭스에서 회의록 찾아 줘".
 ---
 
 # Find and edit Notetrix notes

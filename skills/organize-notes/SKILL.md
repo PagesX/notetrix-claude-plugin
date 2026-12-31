@@ -1,6 +1,6 @@
 ---
 name: organize-notes
-description: Organize notes in Notetrix by making folders, moving notes, renaming folders, and restoring notes from the trash. Use when the user asks to tidy, sort, group or clean up their Notetrix notes, for example "노트 폴더별로 정리해 줘".
+description: Organize notes in Notetrix by making folders, moving notes, renaming folders, and restoring notes from the trash. Use when the user asks to tidy, sort, group or clean up their Notetrix notes, for example "sort my Notetrix notes into folders", "ノートリックスのノートをフォルダに整理して" or "노트릭스 노트 폴더별로 정리해 줘".
 ---
 
 # Organize Notetrix notes
