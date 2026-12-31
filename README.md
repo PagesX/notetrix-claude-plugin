@@ -5,6 +5,7 @@ Turn conversations into notes you can use again. Save a summary, meeting notes o
 ## What you can ask
 
 - "Save a summary of this conversation in Notetrix."
+- "Write up these meeting notes in Notetrix and assign the action items."
 - "Find my Launch plan note and add these three items to its checklist."
 - "What's due this week in Notetrix?"
 - "Give 'Send the quote' in my meeting notes to Hana, due Friday."
@@ -18,6 +19,7 @@ Ask in the language you use. Notetrix is ノートリックス in Japanese and �
 - 日本語: 「この会話をノートリックスの共有ノートにまとめて」
 - 日本語: 「今週のタスクを見せて」
 - 한국어: "이 대화를 노트릭스 공유 노트로 정리해 줘"
+- 한국어: "노트릭스에 회의록 정리해 줘"
 - 한국어: "이번 주 할 일 보여 줘"
 
 ## Skills
@@ -25,8 +27,10 @@ Ask in the language you use. Notetrix is ノートリックス in Japanese and �
 | Skill | What it does |
 | --- | --- |
 | `save-to-notetrix` | Saves conversations, summaries, plans and checklists as notes |
+| `meeting-notes` | Writes up a meeting with decisions and action items, and assigns them after you approve |
 | `find-and-edit-notes` | Finds notes by title, reads them and edits them |
-| `tasks-and-sharing` | Lists, assigns and finishes tasks, reads and leaves comments, and asks you to approve sharing |
+| `manage-tasks` | Lists, assigns and finishes tasks, and reads and leaves comments |
+| `share-notes` | Shares a note or folder after you approve it |
 | `organize-notes` | Makes folders, moves notes and restores them from the trash |
 
 ## Before you start

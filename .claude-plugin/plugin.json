@@ -1,7 +1,7 @@
 {
   "name": "notetrix",
   "displayName": "Notetrix - Notes & Team Tasks",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Shared notes for you, your team and Claude. Save conversations and meeting notes as collaborative notes in Notetrix, find and edit them later, share them with your approval, assign tasks with due dates, and organize everything in folders.",
   "author": {
     "name": "PagesX",
